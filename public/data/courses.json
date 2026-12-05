@@ -52,7 +52,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102657aff8a57535c69615/PSSR_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 32,
-    "earliest_known_date": "2026-12-04",
+    "earliest_known_date": "2026-12-07",
     "lowest_known_price_gbp": 90.0
   },
   {
@@ -66,7 +66,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b1026ac2554ec7bae0445bb/AFF_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 19,
-    "earliest_known_date": "2026-12-05",
+    "earliest_known_date": "2026-12-07",
     "lowest_known_price_gbp": 180.0
   },
   {
@@ -122,7 +122,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b1026e2fa2e7c5afc3d17e5/MC_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 15,
-    "earliest_known_date": "2026-12-05",
+    "earliest_known_date": "2026-12-07",
     "lowest_known_price_gbp": 575.0
   },
   {
@@ -137,7 +137,7 @@
     "source_updated_date": "2026-12-03",
     "provider_count": 6,
     "earliest_known_date": "2026-12-14",
-    "lowest_known_price_gbp": 367.0
+    "lowest_known_price_gbp": 185.0
   },
   {
     "id": "ufpff",
