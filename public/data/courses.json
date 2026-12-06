@@ -38,7 +38,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102af6aff8a57535c69632/EFA_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 43,
-    "earliest_known_date": "2026-12-06",
+    "earliest_known_date": "2026-12-07",
     "lowest_known_price_gbp": 120.0
   },
   {
@@ -109,7 +109,7 @@
     "source_updated_date": "2026-12-03",
     "provider_count": 24,
     "earliest_known_date": "2026-12-07",
-    "lowest_known_price_gbp": 525.0
+    "lowest_known_price_gbp": 532.0
   },
   {
     "id": "mc",
