@@ -10,7 +10,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102669aff8a57535c69616/PST_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 36,
-    "earliest_known_date": "2026-12-09",
+    "earliest_known_date": "2026-12-11",
     "lowest_known_price_gbp": 125.0
   },
   {
@@ -38,7 +38,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102af6aff8a57535c69632/EFA_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 43,
-    "earliest_known_date": "2026-12-09",
+    "earliest_known_date": "2026-12-10",
     "lowest_known_price_gbp": 120.0
   },
   {
@@ -52,7 +52,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102657aff8a57535c69615/PSSR_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 32,
-    "earliest_known_date": "2026-12-09",
+    "earliest_known_date": "2026-12-11",
     "lowest_known_price_gbp": 90.0
   },
   {
@@ -66,7 +66,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b1026ac2554ec7bae0445bb/AFF_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 19,
-    "earliest_known_date": "2026-12-09",
+    "earliest_known_date": "2026-12-10",
     "lowest_known_price_gbp": 180.0
   },
   {
@@ -80,7 +80,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102700aff8a57535c6961b/PSCRB_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 12,
-    "earliest_known_date": "2026-12-09",
+    "earliest_known_date": "2026-12-14",
     "lowest_known_price_gbp": 185.0
   },
   {
@@ -304,7 +304,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102a63ca4cdd1152c69638/GOC_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 17,
-    "earliest_known_date": "2026-12-09",
+    "earliest_known_date": "2027-02-08",
     "lowest_known_price_gbp": 1575.0
   },
   {
@@ -1002,7 +1002,7 @@
     "description": null,
     "confusion_note": null,
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b1947af03ce23c9c0f8b265/SSNR_09.12.26.pdf",
-    "source_updated_date": "2026-12-09",
+    "source_updated_date": "2026-12-10",
     "provider_count": 8,
     "earliest_known_date": null,
     "lowest_known_price_gbp": null
