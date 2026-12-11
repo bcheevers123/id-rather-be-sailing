@@ -10,7 +10,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102669aff8a57535c69616/PST_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 36,
-    "earliest_known_date": "2026-12-11",
+    "earliest_known_date": "2026-12-14",
     "lowest_known_price_gbp": 125.0
   },
   {
@@ -24,7 +24,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102629fa2e7c5afc3d17e4/FPFF_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 25,
-    "earliest_known_date": "2026-12-10",
+    "earliest_known_date": "2026-12-14",
     "lowest_known_price_gbp": 140.0
   },
   {
@@ -38,7 +38,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b102af6aff8a57535c69632/EFA_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 43,
-    "earliest_known_date": "2026-12-10",
+    "earliest_known_date": "2026-12-12",
     "lowest_known_price_gbp": 120.0
   },
   {
@@ -53,7 +53,7 @@
     "source_updated_date": "2026-12-03",
     "provider_count": 32,
     "earliest_known_date": "2026-12-11",
-    "lowest_known_price_gbp": 90.0
+    "lowest_known_price_gbp": 103.0
   },
   {
     "id": "aff",
@@ -66,7 +66,7 @@
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b1026ac2554ec7bae0445bb/AFF_03.12.2026.pdf",
     "source_updated_date": "2026-12-03",
     "provider_count": 19,
-    "earliest_known_date": "2026-12-10",
+    "earliest_known_date": "2026-12-12",
     "lowest_known_price_gbp": 180.0
   },
   {
@@ -109,7 +109,7 @@
     "source_updated_date": "2026-12-03",
     "provider_count": 24,
     "earliest_known_date": "2026-12-14",
-    "lowest_known_price_gbp": 525.0
+    "lowest_known_price_gbp": 532.0
   },
   {
     "id": "mc",
@@ -1002,7 +1002,7 @@
     "description": null,
     "confusion_note": null,
     "source_pdf_url": "https://assets.publishing.service.gov.uk/media/6b1947af03ce23c9c0f8b265/SSNR_09.12.26.pdf",
-    "source_updated_date": "2026-12-10",
+    "source_updated_date": "2026-12-11",
     "provider_count": 8,
     "earliest_known_date": null,
     "lowest_known_price_gbp": null
