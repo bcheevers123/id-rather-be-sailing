@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:32:44.630706+00:00",
+  "generated_at": "2026-12-22T14:28:10.808439+00:00",
   "total_courses": 75,
   "total_providers": 140,
   "total_approvals": 649,
@@ -8,6 +8,6 @@
   "providers_requiring_manual_review": 0,
   "providers_blocking_automated_collection": 0,
   "providers_no_public_schedule": 95,
-  "last_successful_full_refresh": "2026-12-21T15:32:44.630721+00:00",
+  "last_successful_full_refresh": "2026-12-22T14:28:10.808453+00:00",
   "parse_failures": []
 }
