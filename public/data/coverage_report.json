@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T14:28:10.808439+00:00",
+  "generated_at": "2026-12-23T14:14:04.240555+00:00",
   "total_courses": 75,
   "total_providers": 140,
   "total_approvals": 649,
-  "providers_with_dates": 45,
+  "providers_with_dates": 46,
   "providers_with_prices": 25,
   "providers_requiring_manual_review": 0,
   "providers_blocking_automated_collection": 0,
-  "providers_no_public_schedule": 95,
-  "last_successful_full_refresh": "2026-12-22T14:28:10.808453+00:00",
+  "providers_no_public_schedule": 94,
+  "last_successful_full_refresh": "2026-12-23T14:14:04.240567+00:00",
   "parse_failures": []
 }
